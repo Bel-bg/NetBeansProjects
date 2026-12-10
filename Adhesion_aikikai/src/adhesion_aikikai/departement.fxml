@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20.0" prefWidth="520.0" styleClass="root-form" xmlns:fx="http://javafx.com/fxml/1" fx:controller="adhesion_aikikai.DepartementController">
+    <stylesheets>
+        <URL value="@departement.css"/>
+    </stylesheets>
+    <padding>
+        <Insets top="28.0" right="32.0" bottom="28.0" left="32.0"/>
+    </padding>
+
+    <Label text="Nouveau département" styleClass="titre"/>
+
+    <GridPane hgap="14.0" vgap="14.0">
+        <columnConstraints>
+            <ColumnConstraints minWidth="110.0" prefWidth="110.0"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Code" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCode" promptText="ex : AIP" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Nom" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNom" promptText="ex : Analyse et Programmation Informatique" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Description" GridPane.rowIndex="2" GridPane.columnIndex="0" GridPane.valignment="TOP"/>
+        <TextArea fx:id="txtDescription" prefRowCount="3" wrapText="true" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Label fx:id="lblMessage" styleClass="message"/>
+
+    <HBox spacing="10.0" alignment="CENTER_RIGHT">
+        <Button text="Effacer" onAction="#handleEffacer" styleClass="secondaire"/>
+        <Button text="Enregistrer" onAction="#handleEnregistrer" defaultButton="true"/>
+    </HBox>
+</VBox>

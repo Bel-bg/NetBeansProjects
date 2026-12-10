@@ -1,0 +1,60 @@
+.root-form {
+    -fx-background-color: #f4f1ec;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.titre {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f1f1f;
+}
+
+.label {
+    -fx-text-fill: #3a3a3a;
+}
+
+.text-field, .text-area {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: #bdb7ad;
+    -fx-border-width: 1;
+    -fx-padding: 7 9;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #1f1f1f;
+}
+
+.button {
+    -fx-background-color: #1f1f1f;
+    -fx-background-radius: 0;
+    -fx-text-fill: white;
+    -fx-padding: 8 22;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3d3d3d;
+}
+
+.button.secondaire {
+    -fx-background-color: transparent;
+    -fx-border-color: #1f1f1f;
+    -fx-text-fill: #1f1f1f;
+}
+
+.message {
+    -fx-text-fill: #a32020;
+}
+
+.message.succes {
+    -fx-text-fill: #1f6b3a;
+}

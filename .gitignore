@@ -1,0 +1,22 @@
+# --- Dossiers de compilation et binaires ---
+**/build/
+**/dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Configurations locales NetBeans (à ne pas versionner) ---
+**/nbproject/private/
+
+# --- SDK et dépendances lourdes dans ton répertoire ---
+javafx-sdk-17.0.21/
+javafx-sdk-*/
+
+# --- Fichiers sensibles éventuels (ex: mots de passe BDD) ---
+**/config.properties
+
+# --- Fichiers système et éditeurs (Ubuntu / VS Code) ---
+*~
+.DS_Store
+.vscode/

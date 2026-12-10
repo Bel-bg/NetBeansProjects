@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="725.0" prefWidth="1102.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gestion_universite.DepartementController">
+    <stylesheets>
+        <URL value="@departement.css" />
+    </stylesheets>
+   <children>
+      <Label alignment="CENTER" layoutX="14.0" layoutY="14.0" prefHeight="48.0" prefWidth="1062.0" text="Gestions des Départements">
+         <font>
+            <Font name="Lato Regular" size="60.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="156.0" prefHeight="48.0" prefWidth="123.0" text="Nom :" />
+      <Label layoutX="26.0" layoutY="313.0" prefHeight="55.0" prefWidth="123.0" text="SIGLE :" />
+      <Button fx:id="btnEnregistrer" layoutX="14.0" layoutY="541.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="123.0" text="Enregistrer" />
+      <Button fx:id="btnModifier" layoutX="278.0" layoutY="541.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="123.0" text="Modifier" />
+      <TableView fx:id="tableDepartement" layoutX="500.0" layoutY="117.0" prefHeight="400.0" prefWidth="585.0">
+        <columns>
+          <TableColumn fx:id="colNom" prefWidth="298.0" text="NOM" />
+          <TableColumn fx:id="colSigle" prefWidth="285.0" text="SIGLE" />
+        </columns>
+      </TableView>
+      <TextField fx:id="txtNom" layoutX="178.0" layoutY="167.0" />
+      <TextField fx:id="txtSigle" layoutX="178.0" layoutY="328.0" />
+      <Button fx:id="btnActualiser" layoutX="605.0" layoutY="541.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="123.0" text="Actualiser" />
+      <Button fx:id="btnSupprimer" layoutX="917.0" layoutY="541.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="123.0" text="Supprimer" />
+   </children>
+</AnchorPane>
